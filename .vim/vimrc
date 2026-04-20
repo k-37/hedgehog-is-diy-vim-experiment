@@ -348,6 +348,10 @@ function <SID>RG(args) abort
     if len(a:args) > 0
         let l:pattern = a:args
     endif
+
+    " Set last used search pattern.
+    let @/ = l:pattern
+
     call fzf#run(fzf#wrap({
         \ 'source': l:searchcommand .. fzf#shellescape(l:pattern),
         \ 'sinklist': function('s:RgHandler'),
