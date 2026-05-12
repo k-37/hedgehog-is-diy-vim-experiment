@@ -1584,4 +1584,4 @@ elseif filereadable('/opt/homebrew/opt/fzf/plugin/fzf.vim')
     source /opt/homebrew/opt/fzf/plugin/fzf.vim
 endif
 
-" let g:fzf_layout = { 'left': '~50%' }
+let g:fzf_layout = { 'window': { 'width': 0.8, 'height': 0.7 } }
