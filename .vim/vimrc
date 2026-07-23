@@ -81,6 +81,7 @@ endfunction
 
 function! SetStatusLine() abort
     let l:statusLine = ''
+    let l:statusLine .= '%n| '
     let l:statusLine .= '%F'
     let l:statusLine .= '%='
     let l:statusLine .= ' %m'
@@ -1392,7 +1393,7 @@ set tabline=%!SetTabLine()
 " -----------
 
 " Show info in the window title.
-set title titlestring=%t%(\ %M%)%(\ (%{expand(\"%:~:.:h\")})%)%(\ %a%)
+set title titlestring=%(%n\|\ %)%t%(\ %M%)%(\ (%{expand(\"%:~:.:h\")})%)%(\ %a%)
 
 " 9. using the mouse
 " ------------------
